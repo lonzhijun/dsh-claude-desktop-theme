@@ -290,8 +290,7 @@ test('the separate browsing toolbar and compact project actions support all regi
             assert.equal(await devtools.evaluate(aliasHostClasses(`getComputedStyle(document.querySelector('._7514NG_sectionLabel')).display`, hostBuild)), 'none');
           }
           const addDisplay = await devtools.evaluate(`getComputedStyle(document.querySelector('#add-workspace')).display`);
-          if (name === 'rail') assert.notEqual(addDisplay, 'none');
-          else assert.equal(addDisplay, 'none');
+          assert.notEqual(addDisplay, 'none', 'the project toolbar keeps its native add-workspace entry');
           if (name === 'several') {
             const placed = await devtools.evaluate(aliasHostClasses(`(() => {
               const root = document.querySelector('._3WPZCG_root');
