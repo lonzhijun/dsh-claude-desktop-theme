@@ -591,10 +591,11 @@ html[data-dsh-ccd-style="true"] .jJkEga_projectRow .jJkEga_rowActions > :first-c
   }
 }
 
-/* Keep the toolbar limited to Search and view options. The collapsed rail
-   retains its native add-workspace entry. */
+/* Keep the section header's native add-workspace entry: once a conversation
+   is open the composer's workspace picker is gone (the host removes it), so
+   the toolbar's plus is the only visible way to register another folder. */
 html[data-dsh-ccd-style="true"] ._7514NG_root:not(._7514NG_rail) ._7514NG_headerActions > button:last-of-type {
-  display: none;
+  display: inline-flex;
 }
 
 /* View options: the reference's two-knob control stands upright, and the host's
