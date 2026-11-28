@@ -1,6 +1,6 @@
 # 维护说明
 
-本仓库是 [zkforge/dsh-claude-desktop-theme](https://github.com/zkforge/dsh-claude-desktop-theme) 的维护分支（`rywlon/dsh-claude-desktop-theme`），在保留上游 MIT 许可与原作者署名（见 [LICENSE](LICENSE)）的前提下按自己的需要修改主题。
+本仓库是 [zkforge/dsh-claude-desktop-theme](https://github.com/zkforge/dsh-claude-desktop-theme) 的维护分支（`lonzhijun/dsh-claude-desktop-theme`），在保留上游 MIT 许可与原作者署名（见 [LICENSE](LICENSE)）的前提下按自己的需要修改主题。
 
 ## 远端与同步上游
 
@@ -16,7 +16,7 @@ git merge upstream/main
 
 上游 0.10.5 起包含 `.github/workflows/host-compat.yml`（真实宿主冒烟 CI）。本 fork 暂未纳入该文件：本机 `gh` token 只有 `gist`、`read:org`、`repo` scope，推送会因缺少 `workflow` scope 被 GitHub 拒绝。要启用时，先去 GitHub 网页端手工添加该文件（或执行 `gh auth refresh -h github.com -s workflow` 后再推送），然后运行 `npm run test:host`。
 
-README 与其它文档里的绝对链接指向本 fork（`rywlon/dsh-claude-desktop-theme`），[scripts/check-architecture.mjs](scripts/check-architecture.mjs) 的 `RAW_PREFIX` 也同步指向本 fork；上游仓库只在 README 的出处说明与 git remote 里出现。
+README 与其它文档里的绝对链接指向本 fork（`lonzhijun/dsh-claude-desktop-theme`），[scripts/check-architecture.mjs](scripts/check-architecture.mjs) 的 `RAW_PREFIX` 也同步指向本 fork；上游仓库只在 README 的出处说明与 git remote 里出现。
 
 ## 本地验证
 

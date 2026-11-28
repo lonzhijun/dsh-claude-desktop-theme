@@ -54,7 +54,7 @@ $ccdApp = if ($env:DSH_CCD_APP) { $env:DSH_CCD_APP } else { Join-Path $env:LOCAL
 ## 从源码安装
 
 ```sh
-git clone https://github.com/rywlon/dsh-claude-desktop-theme.git
+git clone https://github.com/lonzhijun/dsh-claude-desktop-theme.git
 cd dsh-claude-desktop-theme
 ```
 
